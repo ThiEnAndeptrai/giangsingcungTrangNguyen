@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07131c">
+  <title>Giáng Sinh của chúng mình</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><div class="moon"></div><div class="stars"></div></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <section class="entry" id="entry" aria-label="Lời chúc Giáng Sinh">
+    <div class="entry-card">
+      <span class="gift-icon" aria-hidden="true">🎁</span>
+      <div class="eyebrow"></div>
+      <h1>Chúc mừng<br>Giáng sinh<br>Cục zàng</h1>
+      <p></p>
+      <button class="open-btn" id="openBtn">Mở món quà <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+  <main class="main" id="main">
+    <header class="topbar"><div class="brand">✦ &nbsp; Christmas, with love</div><button class="music-btn" id="musicBtn" aria-label="Bật hoặc tắt nhạc"><span>♫</span> Nhạc nền: tắt</button></header>
+    <section class="hero">
+      <div class="copy">
+        <div class="eyebrow"></div>
+        <h2>Yêu <em>Em</em></h2>
+        <p class="wish">Nếu 1 ngày nào đó có người iu em nhiều hơn anh thì chắc chắn đó là <strong>anh của ngày mai.</strong></p>
+        <div class="signature">Merry Christmas, Trang Nguyênnnn♥</div>
+      </div>
+      <div class="photo-stage" aria-label="Khoảnh khắc của hai chúng mình">
+        <div class="photo-frame"><img id="couplePhoto" src="assets/couple-kiss.jpg" alt="Hai chúng mình bên nhau trong khoảnh khắc ngọt ngào"><div class="photo-note">you are my favorite place</div></div>
+        <div class="photo-stamp">MADE<br>WITH<br>LOVE ♥</div><span class="photo-spark s1">✦</span><span class="photo-spark s2">✧</span>
+      </div>
+    </section>
+    <div class="footer">MERRY CHRISTMAS &nbsp;·&nbsp; YÊU EM HÔM NAY VÀ MỌI NGÀY</div>
+  </main>
+  <div class="sleigh" id="sleigh" role="button" tabindex="0" aria-label="Bấm ông già Noel để nhận quà">
+    <svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Reindeer -->
+      <g stroke="#b17d4b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M54 64 Q67 42 89 52 L105 69 L94 83 L72 82 L60 95 M76 81 L76 112 M92 82 L105 109 M58 74 L45 105 M51 105 L60 107 M103 69 L111 53"/>
+        <path d="M82 50 Q76 37 80 27 M80 37 L68 31 M84 43 L94 30 M92 34 L102 28"/>
+      </g><circle cx="88" cy="55" r="3" fill="#281d16"/><circle cx="110" cy="53" r="5" fill="#bf343d"/>
+      <path d="M38 75 Q28 67 25 59" fill="none" stroke="#b17d4b" stroke-width="5" stroke-linecap="round"/>
+      <!-- Sleigh runners and body -->
+      <path d="M110 105 Q160 125 224 103 Q238 99 243 109 Q235 129 199 131 L125 131 Q103 130 100 119" fill="none" stroke="#e7bd75" stroke-width="5" stroke-linecap="round"/>
+      <path d="M119 73 Q152 79 211 75 L225 103 Q210 117 145 115 Q125 111 119 73" fill="#b93b47" stroke="#f0d297" stroke-width="3"/>
+      <path d="M145 78 L160 108 M173 78 L183 110 M200 78 L205 107" stroke="#f0d297" stroke-width="3" opacity=".85"/>
+      <!-- Santa -->
+      <path d="M155 76 Q153 52 171 42 Q193 37 206 60 L211 78Z" fill="#d7b18b"/>
+      <circle cx="182" cy="49" r="15" fill="#efc5a4"/><path d="M170 42 Q167 28 181 25 Q194 24 197 38 L190 38 Q184 33 177 42Z" fill="#b93341"/><path d="M174 29 Q183 16 198 21 Q191 29 196 39" fill="#bb3541" stroke="#f7e5d5" stroke-width="4" stroke-linecap="round"/><circle cx="198" cy="21" r="5" fill="#fff3e5"/>
+      <path d="M170 54 Q181 57 194 51 L201 64 Q195 79 179 75 Q170 70 170 54" fill="#fff5e8"/><circle cx="185" cy="48" r="2" fill="#442b25"/>
+      <path d="M157 78 Q145 84 140 96" stroke="#efc5a4" stroke-width="10" stroke-linecap="round"/><path d="M139 95 l-5 -4 M139 95 l-2 -6 M139 95 l4 -4" stroke="#fff4dc" stroke-width="4" stroke-linecap="round"/>
+      <path d="M214 78 Q229 67 237 73" stroke="#e4c195" stroke-width="5" stroke-dasharray="3 6" fill="none"/>
+      <!-- gifts -->
+      <rect x="128" y="84" width="19" height="22" rx="2" fill="#e7c578"/><path d="M137 84v22m-9-14h19" stroke="#bb414a" stroke-width="3"/><path d="M133 84q-6-7 1-7q4 0 3 7q1-7 5-7q6 0 0 7" fill="none" stroke="#bb414a" stroke-width="2"/>
+      <circle cx="245" cy="76" r="3" fill="#ffdf9c"/><circle cx="257" cy="65" r="2" fill="#fff"/><path d="M261 85l3 5 5 1-4 4 1 5-5-3-5 3 1-5-4-4 6-1z" fill="#f5d79e"/>
+    </svg>
+    <span class="sleigh-message" id="sleighMessage" aria-live="polite">anh iu em</span>
+  </div>
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
